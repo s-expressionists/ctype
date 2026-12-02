@@ -97,29 +97,29 @@
                  (:file "suites" :depends-on ("packages"))
                  (:module "ansi"
                   :depends-on ("suites" "rt" "packages")
-                  :components ((:file "aux")
+                  :components ((:file "auxiliary")
                                (:file "subtypep-array"
-                                :depends-on ("aux"))
+                                :depends-on ("auxiliary"))
                                (:file "subtypep-complex"
-                                :depends-on ("aux"))
+                                :depends-on ("auxiliary"))
                                (:file "subtypep-cons"
-                                :depends-on ("aux"))
+                                :depends-on ("auxiliary"))
                                (:file "subtypep-eql"
-                                :depends-on ("aux"))
+                                :depends-on ("auxiliary"))
                                (:file "subtypep-float"
-                                :depends-on ("aux"))
+                                :depends-on ("auxiliary"))
                                (:file "subtypep-function"
-                                :depends-on ("aux"))
+                                :depends-on ("auxiliary"))
                                (:file "subtypep-integer"
-                                :depends-on ("aux"))
+                                :depends-on ("auxiliary"))
                                (:file "subtypep-member"
-                                :depends-on ("aux"))
+                                :depends-on ("auxiliary"))
                                (:file "subtypep-rational"
-                                :depends-on ("aux"))
+                                :depends-on ("auxiliary"))
                                (:file "subtypep-real"
-                                :depends-on ("aux"))
-                               (:file "subtypep" :depends-on ("aux"))
-                               (:file "typep" :depends-on ("aux"))))
+                                :depends-on ("auxiliary"))
+                               (:file "subtypep" :depends-on ("auxiliary"))
+                               (:file "typep" :depends-on ("auxiliary"))))
                  (:module "ext"
                   :depends-on ("suites" "rt" "packages")
                   :components ((:file "data-structures")))))))
